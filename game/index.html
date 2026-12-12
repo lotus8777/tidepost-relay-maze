@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidepost Relay — a stamp-collecting maze</title>
+<meta name="description" content="Guide the owl postmaster through five harbour mazes. Collect 3 stamps, dodge patrol crabs, ride the tide gates and open the red EXIT.">
+<link rel="stylesheet" href="./src/style.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="game" width="1280" height="720" tabindex="0" role="application"
+    aria-label="Tidepost Relay maze game. Use arrow keys or WASD to move, click a corridor to auto-walk, Space drops a signpost, Shift sprints, P pauses, M mutes, R restarts, H shows help."></canvas>
+  <p id="live" class="sr-only" aria-live="polite"></p>
+  <noscript><p class="noscript">Tidepost Relay needs JavaScript to deliver the post.</p></noscript>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
