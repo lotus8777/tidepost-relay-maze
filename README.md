@@ -1,8 +1,8 @@
 # tidepost-relay-maze
 
-[![License: MIT](https://img.shields.io/github/license/lotus8777/tidepost-relay-maze)](LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/lotus8777/tidepost-relay-maze)](https://github.com/lotus8777/tidepost-relay-maze/commits)
-[![Repo size](https://img.shields.io/github/repo-size/lotus8777/tidepost-relay-maze)](https://github.com/lotus8777/tidepost-relay-maze)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/lotus8777/tidepost-relay-maze/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/lotus8777/tidepost-relay-maze/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 **Tidepost Relay** — a bright sea-chart maze for the desktop browser. You are the owl postmaster of five harbours. The whole chart is always on screen: collect **3 stamps**, watch the red **EXIT** gate swing open, and fly for it — while tide gates open and close on a timer, patrol crabs send you back to the last mailbox, and paired buoys spit you across the harbour. Your ink route and the filling minimap chart everywhere you have been.
 
